@@ -3,34 +3,25 @@ Debug/
 Release/
 targetConfigs/
 
-# Ignore Eclipse/CCS workspace metadata
-*.launch
-*.settings/
-.metadata/
-*.project
-*.cproject
-
-# Ignore compiled object files
+# Ignore compiled object and build artifacts
 *.obj
 *.o
 *.d
 *.map
 *.out
-
-# Ignore auto-generated linker files and dependency files
 *.mk
 subdir_vars.mk
 sources.mk
 makefile
 
-# Ignore logs and backup files
+# Logs and temporary files
 *.log
 *.bak
 *.tmp
 
-# Ignore python virtual envs (if used)
+# Python environments
 venv/
 
-# Ignore OS junk files
+# OS junk
 .DS_Store
 Thumbs.db
